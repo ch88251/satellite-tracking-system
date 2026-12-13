@@ -1,1 +1,2 @@
-/home/chayes/projects/satellite-tracking-system/sts-common/src/test/java/com/example/sts/common/SampleTest.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/test/java/com/example/sts/common/model/CommandStatusTest.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/test/java/com/example/sts/common/model/CommandTypeTest.java

@@ -1,1 +1,2 @@
-com/example/sts/common/SampleTest.class
+com/example/sts/common/model/CommandStatusTest.class
+com/example/sts/common/model/CommandTypeTest.class

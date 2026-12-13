@@ -1,0 +1,6 @@
+/home/chayes/projects/satellite-tracking-system/sts-common/src/main/java/com/example/sts/common/model/CommandStatus.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/main/java/com/example/sts/common/model/CommandType.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/main/java/com/example/sts/common/model/ContactType.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/main/java/com/example/sts/common/model/OperatorRole.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/main/java/com/example/sts/common/model/SatelliteMode.java
+/home/chayes/projects/satellite-tracking-system/sts-common/src/main/java/com/example/sts/common/model/Severity.java
