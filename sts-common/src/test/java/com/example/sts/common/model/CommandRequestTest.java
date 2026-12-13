@@ -2,14 +2,17 @@ package com.example.sts.common.model;
 
 import java.util.UUID;
 
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertAll;
 
 
@@ -92,4 +95,47 @@ class CommandRequestTest {
         );
     }
 
+    @Test
+    void ofGivesUniqueIdsWithEachInvocation() {
+        var request1 = CommandRequest.of(
+                SATELLITE_ID,
+                CommandType.PING,
+                null,
+                OPERATOR
+        );
+        var request2 = CommandRequest.of(
+                SATELLITE_ID,
+                CommandType.PING,
+                null,
+                OPERATOR
+        );
+
+        assertNotEquals(request1.commandId(), request2.commandId());
+    }
+
+    @Test
+    void nullTypeShouldThrow() {
+        assertThrows(NullPointerException.class, () -> CommandRequest.of(
+                SATELLITE_ID,
+                null,
+                null,
+                OPERATOR
+        ));
+    }
+
+    @Test
+    void nullSatelliteIdShouldThrow() {
+        assertThrows(NullPointerException.class, () -> CommandRequest.of(
+                null,
+                CommandType.PING,
+                null,
+                OPERATOR
+        ));
+    }    
+
+    @Test
+    void nullIdShouldThrow() {
+        assertThrows(NullPointerException.class,
+                () -> new CommandRequest(null, SATELLITE_ID, CommandType.PING, null, OPERATOR));
+    }    
 }

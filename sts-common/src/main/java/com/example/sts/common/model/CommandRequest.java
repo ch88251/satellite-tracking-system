@@ -10,6 +10,7 @@ public record CommandRequest(UUID commandId, String satelliteId, CommandType typ
 
     public CommandRequest {
         Objects.requireNonNull(commandId, "commandId");
+        Objects.requireNonNull(satelliteId, "satelliteId");
         Objects.requireNonNull(type, "type");
     }
 
