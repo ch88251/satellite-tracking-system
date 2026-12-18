@@ -7,9 +7,11 @@ package com.example.sts.common.geo;
 public final class GeoMath {
 
     public static final double EARTH_RADIUS_KM = 6371.0;
-    /** Earth's gravitational parameter, km^3/s^2. */
+
+    // Earth's gravitational parameter, km^3/s^2.
     public static final double MU_KM3_S2 = 398_600.4418;
-    /** Sidereal rotation rate, rad/s. */
+
+    // Sidereal rotation rate, rad/s. 
     public static final double EARTH_ROTATION_RAD_S = 7.2921159e-5;
 
     private GeoMath() {

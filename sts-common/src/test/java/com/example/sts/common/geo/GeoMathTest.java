@@ -26,4 +26,5 @@ class GeoMathTest {
         double[] edge = GeoMath.destination(0, 0, 90, radius);
         assertEquals(10, GeoMath.elevationDeg(0, 0, edge[0], edge[1], 550), 0.01);
     }    
+    
 }
